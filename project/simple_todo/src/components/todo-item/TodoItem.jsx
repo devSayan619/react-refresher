@@ -8,7 +8,7 @@ import {
   Typography,
 } from "@mui/material";
 
-const TodoItem = ({ todo }) => {
+const TodoItem = ({ todo, fetchSelectedTodoID }) => {
   return (
     <Card
       sx={{
@@ -35,6 +35,7 @@ const TodoItem = ({ todo }) => {
               opacity: "1",
             },
           }}
+          onClick={() => fetchSelectedTodoID(todo.id)}
         >
           Details
         </Button>
